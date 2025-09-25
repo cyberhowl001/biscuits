@@ -1,0 +1,34 @@
+
+.acor{
+   letter-spacing: 5px;
+}
+.show{
+   background: url(./tools/milk.jpeg);
+   background-position: center;
+   background-size: cover;
+   background-repeat: no-repeat;
+}
+#body{
+   background: #e8af35;
+
+}
+#imm{
+   box-shadow: -14px 14px 21px #ca982e,
+                 14px -14px 21px #ffc63c;
+}
+#tex{
+   background: linear-gradient(225deg, #f8bb39, #d19e30);
+   box-shadow: -14px 14px 21px #ca982e,
+   14px -14px 21px #ffc63c;
+}
+header{
+   background: linear-gradient(225deg, #f8bb39, #d19e30);
+   box-shadow: -14px 14px 21px #ca982e,
+   14px -14px 21px #ffc63c;
+}
+#te{
+   background: linear-gradient(225deg, #ff7979, #d86666);
+   box-shadow: -14px 14px 21px #d16262,
+   14px -14px 21px #ff8080;
+}
+
